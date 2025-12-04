@@ -1,0 +1,105 @@
+body {
+    background: #f7f7f7;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* LOGIN */
+.login-bg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-box {
+    width: 400px;
+    background: white;
+    padding: 25px;
+    border: 2px solid #333;
+}
+
+.login-box h1 {
+    text-align: center;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0 15px;
+}
+
+.btn {
+    padding: 8px 15px;
+    background: #ddd;
+    border: 1px solid #000;
+}
+
+.btn-outline {
+    padding: 8px 15px;
+    background: white;
+    border: 1px solid #000;
+}
+
+/* DASHBOARD */
+.top-bar {
+    background: white;
+    padding: 15px;
+    border-bottom: 2px solid #333;
+    display: flex;
+    justify-content: space-between;
+}
+
+.container {
+    width: 90%;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    border: 2px solid #333;
+}
+
+.header-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.vis-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.vis-table th, .vis-table td {
+    padding: 12px;
+    border-bottom: 1px dashed #888;
+}
+
+.cards {
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    border: 2px solid #000;
+    width: 150px;
+    text-align: center;
+    padding: 15px;
+}
+
+.card .label {
+    font-size: 16px;
+}
+
+.card .num {
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.delete-btn {
+    background: white;
+    border: 1px solid #c00;
+    color: #c00;
+    padding: 5px 10px;
+}
